@@ -2,7 +2,7 @@
 
 ## 1. Git
 
-> [Git 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki)
+> [Git 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki/Git)
 
 ## 2. Python
 
