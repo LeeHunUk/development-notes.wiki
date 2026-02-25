@@ -25,6 +25,6 @@
 
 > [Docker 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki)
 
-## 7. etc
+## 7. ETC
 
-> [etc 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki)
+> [기타 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki/ETC)
