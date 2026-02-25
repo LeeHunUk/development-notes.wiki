@@ -6,7 +6,8 @@
 
 ## 2. Python
 
-> [Python-Study 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki/Python%E2%80%90Study)
+> [Python-Study 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki/Python%E2%80%90Study)   
+> [Python-Memo 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki/Python%E2%80%90Memo)
 
 ## 3. AWS
 
