@@ -11,7 +11,7 @@
 
 ## 3. AWS
 
-> [AWS 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki)
+> [AWS 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki/AWS)
 
 ## 4. Linux
 
