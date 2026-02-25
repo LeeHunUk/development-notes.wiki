@@ -15,15 +15,15 @@
 
 ## 4. Linux
 
-> [Linux 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki)
+> [Linux 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki/Linux)
 
 ## 5. DB
 
-> [DB 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki)
+> [DB 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki/DB)
 
 ## 6. Docker
 
-> [Docker 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki)
+> [Docker 메모 확인하기](https://github.com/LeeHunUk/development-notes/wiki/Docker)
 
 ## 7. ETC
 
